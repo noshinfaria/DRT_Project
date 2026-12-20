@@ -1,0 +1,19 @@
+# Raw and scored data: too large for GitHub (100 MB per-file limit).
+# Rebuild with drt302.py (log, then score) or share separately.
+drt_data/trip_updates.csv
+drt_data/scored_vs_vehicle_positions.csv
+
+# Backups and temporary files
+*.bak
+*.bak.csv
+*.bak1
+~$*
+
+# Python / Node / editor clutter
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.vscode/
+.DS_Store
+Thumbs.db
